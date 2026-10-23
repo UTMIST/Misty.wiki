@@ -53,7 +53,10 @@ incorrect, contact a Misty admin with the correction you need.
 
 Here is an illustrated `/whoami` reply for a fictional member:
 
-![Illustrative private profile reply showing Alex Chen, alex@example.com, member access, Active status, and the linked Discord account Alex.](https://raw.githubusercontent.com/wiki/UTMIST/Misty/assets/profile-example.png)
+<a href="https://raw.githubusercontent.com/wiki/UTMIST/Misty/assets/profile-example.png">
+  <img src="https://raw.githubusercontent.com/wiki/UTMIST/Misty/assets/profile-example.png" width="420"
+       alt="Illustrative private profile reply showing Alex Chen, alex@example.com, member access, Active status, and the linked Discord account Alex.">
+</a>
 
 <details>
 <summary>Read the example as text</summary>

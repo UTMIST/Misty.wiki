@@ -110,7 +110,10 @@ To add a document through a conversation:
 The private preview looks like this illustrated example. The URL is a
 placeholder; your preview shows the actual URL and options Misty proposes.
 
-![Illustration of a private document preview listing the URL, Robotics team, onboarding tag, and request channel, followed by Confirm and Cancel buttons.](https://raw.githubusercontent.com/wiki/UTMIST/Misty/assets/confirmation-example.png)
+<a href="https://raw.githubusercontent.com/wiki/UTMIST/Misty/assets/confirmation-example.png">
+  <img src="https://raw.githubusercontent.com/wiki/UTMIST/Misty/assets/confirmation-example.png" width="420"
+       alt="Illustration of a private document preview listing the URL, Robotics team, onboarding tag, and request channel, followed by Confirm and Cancel buttons.">
+</a>
 
 <details>
 <summary>Read the example as text</summary>

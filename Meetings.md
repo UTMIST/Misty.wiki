@@ -160,7 +160,10 @@ For a fictional robotics meeting, a question such as
 `/qna question:What did we decide about the wiring diagram?` might produce
 this private reply:
 
-![Illustrative Q&A reply for a fictional Robotics weekly meeting. The answer cites Alex at 08:42 and Sam at 10:05, and reports a transcript window of 03:00 to 18:00.](https://raw.githubusercontent.com/wiki/UTMIST/Misty/assets/qna-example.png)
+<a href="https://raw.githubusercontent.com/wiki/UTMIST/Misty/assets/qna-example.png">
+  <img src="https://raw.githubusercontent.com/wiki/UTMIST/Misty/assets/qna-example.png" width="420"
+       alt="Illustrative Q&amp;A reply for a fictional Robotics weekly meeting. The answer cites Alex at 08:42 and Sam at 10:05, and reports a transcript window of 03:00 to 18:00.">
+</a>
 
 <details>
 <summary>Read the example as text</summary>
