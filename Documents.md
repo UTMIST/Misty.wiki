@@ -4,6 +4,23 @@ Use Misty to find a team document, save a useful link in the catalog, or
 make a Google folder available for automatic discovery. You need a
 [linked account](https://github.com/UTMIST/Misty/wiki/Getting-started) to use the document commands.
 
+## How a file reaches Misty
+
+The original file stays with its source, such as Google Drive. Misty's
+catalog keeps its title and link, along with the information needed to
+decide who can find it. For supported readable files, Misty also processes
+the text into a searchable copy that can support answers in chat.
+
+This happens after you add a link or Misty discovers a shared Google file.
+Periodic refresh picks up later source edits and access changes, so a
+successful edit in Google does not mean Misty's copy has already updated.
+Open the original link when you need to check the latest wording.
+
+To share through your team, start with
+[how team Google access works](https://github.com/UTMIST/Misty/wiki/Teams#use-your-teams-google-files).
+Admins setting up a folder for everyone should follow
+[Share team documents](https://github.com/UTMIST/Misty/wiki/Managing-access-and-documents#share-team-documents).
+
 ## Find a document
 
 1. In Discord, choose `/doc search`.

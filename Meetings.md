@@ -107,10 +107,22 @@ For a saved recording, Misty also posts a Google Doc link once saving
 succeeds. The Doc contains the minutes and transcript, and you need your
 own Google permission to open it.
 
+Misty creates that Doc in the configured meeting-records location in Google
+Drive, organized by voice channel. Use the posted link to open the record;
+members are given access to the Doc, rather than the storage folder. The
+record is also added to Misty's catalog and processed for authorized
+document search. Processing can finish after the Doc has been saved.
+
 The saved Doc is shared using the teams configured for the voice channel.
+Members receive Commenter access through those teams' managed Google
+Groups, so they can read and comment on the record.
 If that access cannot be established, Misty marks the Doc **admin-only**.
 Ask a Misty admin if you cannot open it. The PDF's audience is still everyone
 who can read the Discord destination, including when the Doc is admin-only.
+
+Admins should follow [Set up saved meeting access](https://github.com/UTMIST/Misty/wiki/Managing-access-and-documents#set-up-saved-meeting-access)
+before the meeting. That guide explains the voice-channel setup and how
+later changes to team membership affect existing Group shares.
 
 If the PDF arrives but the Doc link is delayed, keep the PDF and read
 Misty's notice. Pending saves and link delivery can be retried automatically.

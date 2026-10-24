@@ -54,6 +54,22 @@ If a document works in a DM but not in a shared conversation, ask an admin
 to check that channel's team settings. A thread uses its parent channel's
 document settings.
 
+## My team or Google access is missing
+
+1. Run `/my-teams`. If the team is missing, ask a Misty admin to check the
+   directory membership.
+2. If the team is present, check the Google account you are using. Its
+   address should be your primary or a verified additional Misty email.
+3. Ask an admin to check the team's Google Group sync and ask the file
+   owner to confirm the file is shared with that Group or your address.
+4. If the file opens in Google but is missing from `/doc search`, use the
+   [missing-document checks](#i-cannot-find-a-document) above.
+
+Joining a Discord channel does not create a team membership or Google
+share. The [Teams guide](https://github.com/UTMIST/Misty/wiki/Teams) explains each step; admins can use
+[Check the Google Group](https://github.com/UTMIST/Misty/wiki/Managing-people-and-teams#check-the-google-group)
+for recovery.
+
 ## An action did not finish
 
 If a **Review privately** or **Confirm** button expired, submit a new

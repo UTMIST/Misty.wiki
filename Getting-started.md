@@ -80,7 +80,8 @@ memberships; they are not shown in this profile card.
 
 </details>
 
-You are now ready to [talk to Misty](https://github.com/UTMIST/Misty/wiki/Talking-to-Misty),
+Next, read [Teams](https://github.com/UTMIST/Misty/wiki/Teams) to check your memberships and understand how
+they connect to Google access. You can also [talk to Misty](https://github.com/UTMIST/Misty/wiki/Talking-to-Misty),
 [find a document](https://github.com/UTMIST/Misty/wiki/Documents), or [record a meeting](https://github.com/UTMIST/Misty/wiki/Meetings).
 
 ## Add another email
@@ -96,8 +97,10 @@ You must already be linked before doing this.
 4. Wait for Misty to confirm that the address has been added.
 
 This adds another verified address to your account. Your primary email
-stays the same, and the file owner still needs to give that address access
-in Google Drive.
+stays the same. When managed Google Groups is enabled, Misty also schedules
+updates to add that address to your current teams' Groups. File owners must
+still share their files with your address or the appropriate Group. See
+[Use your team's Google files](https://github.com/UTMIST/Misty/wiki/Teams#use-your-teams-google-files).
 
 For this task, finish with `/verify-email`. `/verify-code` is used for the
 initial Discord link. If the additional-email code expires, start again
@@ -125,7 +128,7 @@ shared with Alex's Google account.
 
 Your `/whoami` reply includes an **access level**. Members can use the
 everyday features in this guide. The team and settings changes in the
-[administrator guide](https://github.com/UTMIST/Misty/wiki/Teams-and-administration#administrator-tasks)
+[administrator guide](https://github.com/UTMIST/Misty/wiki/Administration)
 require `admin` or `superuser` access.
 
 A Discord server role, a team role such as `lead`, or a team's admin flag

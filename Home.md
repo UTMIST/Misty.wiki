@@ -1,8 +1,8 @@
 # Misty user guide
 
-Misty is UTMIST's assistant in Discord. You can use it to find team
-information, ask questions about documents, and record voice meetings so
-you can return to the notes afterward.
+Misty connects UTMIST's team directory, Google document access, and meeting
+notes through Discord. Use it to find your teammates, work with team
+documents, and return to the notes after a voice meeting.
 
 This guide explains how to use **Misty v1.0.0**. You do not need to install
 anything or work with the code to get started.
@@ -15,19 +15,48 @@ access to the email address on your member record. If you have not been
 added yet, an exec or Misty admin can help.
 
 Once you are linked, run `/whoami` to check your profile and `/my-teams` to
-see your memberships. Then choose a task below.
+see your memberships. Read [Teams](https://github.com/UTMIST/Misty/wiki/Teams) next: it explains how your
+roster, roles, and Google access fit together.
 
-## Find what you need
+## For members
 
 | Your task | Guide |
 |---|---|
 | Set up your account or add another email | [Getting started](https://github.com/UTMIST/Misty/wiki/Getting-started) |
-| Ask Misty a question or have a private conversation | [Talking to Misty](https://github.com/UTMIST/Misty/wiki/Talking-to-Misty) |
+| Find your teammates and understand team access | [Teams](https://github.com/UTMIST/Misty/wiki/Teams) |
 | Find a document or add one for your team | [Documents](https://github.com/UTMIST/Misty/wiki/Documents) |
+| Ask Misty a question or have a private conversation | [Talking to Misty](https://github.com/UTMIST/Misty/wiki/Talking-to-Misty) |
 | Record a meeting and get the notes | [Meetings](https://github.com/UTMIST/Misty/wiki/Meetings) |
 | Catch up on an active meeting | [Live meeting Q&A — in progress](https://github.com/UTMIST/Misty/wiki/Meetings#live-meeting-qa) |
-| Find your teammates or manage a team | [Teams and administration](https://github.com/UTMIST/Misty/wiki/Teams-and-administration) |
 | Resolve a problem or get help | [Help and troubleshooting](https://github.com/UTMIST/Misty/wiki/Help-and-troubleshooting) |
+
+## For administrators
+
+Start with [Administration](https://github.com/UTMIST/Misty/wiki/Administration) for the setup sequence and
+who handles each part. Then choose the work you need to do:
+
+| Your task | Guide |
+|---|---|
+| Onboard people, create teams, manage memberships, and check Google Groups | [Managing people and teams](https://github.com/UTMIST/Misty/wiki/Managing-people-and-teams) |
+| Share folders, configure channels and meeting access, remove documents, and adjust allowances | [Managing documents and access](https://github.com/UTMIST/Misty/wiki/Managing-access-and-documents) |
+
+## Beyond Discord
+
+Discord is where you ask Misty to act and read its replies. Some actions
+also affect your accounts and files elsewhere:
+
+| Where | What happens there |
+|---|---|
+| Your email inbox | You receive codes to link Discord or verify an additional address. |
+| Misty's directory | Your person record, team memberships, and roles are stored. |
+| Google Groups | When enabled, Misty keeps each team's managed Group in sync with its active members' primary and verified emails. |
+| Google Drive and Misty's document catalog | File owners share source files. Misty reads supported files, records their access, and processes text so you can search and ask questions. |
+| Saved meeting records | Misty prepares a PDF for Discord and, when saving is enabled and succeeds, a Google Doc with minutes and the transcript. The saved Doc is also catalogued for authorized retrieval. |
+
+A team membership, a Google share, and permission to read a Discord channel
+each control a different part of the experience. [Teams](https://github.com/UTMIST/Misty/wiki/Teams) explains
+those connections; [Documents](https://github.com/UTMIST/Misty/wiki/Documents) and [Meetings](https://github.com/UTMIST/Misty/wiki/Meetings)
+walk through what you should see in each tool.
 
 ## Two ways to use Misty
 
